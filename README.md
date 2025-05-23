@@ -67,6 +67,126 @@ This repository provides a collection of scripts for:
 
 ## Folder Structure
 
+````text
+├── ICM
+│   ├── 150_ICM.csv
+│   └── 500_ICM.csv
+├── README.md
+└── code
+    ├── Quantum_annealing
+    │   ├── QA_sample.py
+    │   ├── SA_sample.py
+    │   ├── SGD_sample.py
+    │   ├── TS_sample.py
+    │   └── hybrid_sample.py
+    └── based model
+        ├── CTR
+        │   ├── DeepFM
+        │   │   ├── CTR.py
+        │   │   └── CTR_eval.py
+        │   └── FiBiNET
+        │       ├── CTR.py
+        │       └── CTR_eval.py
+        ├── KNN
+        │   ├── calculated_nDCG_150.py
+        │   └── calculated_nDCG_500.py
+        ├── MLP
+        │   ├── NN_sample_result.py
+        │   ├── NN_sample_result_500_retrain.py
+        │   ├── NN_sample_result_retrain.py
+        │   ├── data
+        │   │   ├── __pycache__
+        │   │   │   ├── datasets.cpython-310.pyc
+        │   │   │   ├── datasets.cpython-312.pyc
+        │   │   │   └── datasets.cpython-38.pyc
+        │   │   └── datasets.py
+        │   ├── scripts
+        │   │   ├── __pycache__
+        │   │   │   └── train_model.cpython-310.pyc
+        │   │   ├── conbination.py
+        │   │   └── preprocess_data.py
+        │   └── src
+        │       ├── config.py
+        │       ├── models
+        │       │   ├── __pycache__
+        │       │   │   ├── model.cpython-310.pyc
+        │       │   │   ├── model.cpython-312.pyc
+        │       │   │   └── model.cpython-38.pyc
+        │       │   └── model.py
+        │       ├── training
+        │       │   ├── __pycache__
+        │       │   │   ├── train.cpython-310.pyc
+        │       │   │   ├── train.cpython-312.pyc
+        │       │   │   └── train.cpython-38.pyc
+        │       │   └── train.py
+        │       └── utils
+        │           ├── __pycache__
+        │           │   ├── evaluate.cpython-310.pyc
+        │           │   ├── evaluate.cpython-312.pyc
+        │           │   ├── evaluate.cpython-38.pyc
+        │           │   ├── loss_functions.cpython-310.pyc
+        │           │   ├── loss_functions.cpython-312.pyc
+        │           │   ├── loss_functions.cpython-38.pyc
+        │           │   ├── metrics.cpython-310.pyc
+        │           │   ├── metrics.cpython-312.pyc
+        │           │   ├── metrics.cpython-38.pyc
+        │           │   ├── utils.cpython-310.pyc
+        │           │   ├── utils.cpython-312.pyc
+        │           │   └── utils.cpython-38.pyc
+        │           ├── evaluate.py
+        │           ├── loss_functions.py
+        │           ├── metrics.py
+        │           └── utils.py
+        └── NCF
+            ├── NCF_sample_result.py
+            ├── NCF_sample_result_150.py
+            ├── data
+            │   ├── __pycache__
+            │   │   ├── datasets.cpython-310.pyc
+            │   │   ├── datasets.cpython-312.pyc
+            │   │   └── datasets.cpython-38.pyc
+            │   └── datasets.py
+            ├── scripts
+            │   ├── __pycache__
+            │   │   └── train_model.cpython-310.pyc
+            │   ├── conbination.py
+            │   └── preprocess_data.py
+            └── src
+                ├── __pycache__
+                │   ├── config.cpython-310.pyc
+                │   ├── config.cpython-312.pyc
+                │   └── config.cpython-38.pyc
+                ├── config.py
+                ├── models
+                │   ├── __pycache__
+                │   │   ├── model.cpython-310.pyc
+                │   │   ├── model.cpython-312.pyc
+                │   │   └── model.cpython-38.pyc
+                │   └── model.py
+                ├── training
+                │   ├── __pycache__
+                │   │   ├── train.cpython-310.pyc
+                │   │   ├── train.cpython-312.pyc
+                │   │   └── train.cpython-38.pyc
+                │   └── train.py
+                └── utils
+                    ├── __pycache__
+                    │   ├── evaluate.cpython-310.pyc
+                    │   ├── evaluate.cpython-312.pyc
+                    │   ├── evaluate.cpython-38.pyc
+                    │   ├── loss_functions.cpython-310.pyc
+                    │   ├── loss_functions.cpython-312.pyc
+                    │   ├── loss_functions.cpython-38.pyc
+                    │   ├── metrics.cpython-310.pyc
+                    │   ├── metrics.cpython-312.pyc
+                    │   ├── metrics.cpython-38.pyc
+                    │   ├── utils.cpython-310.pyc
+                    │   ├── utils.cpython-312.pyc
+                    │   └── utils.cpython-38.pyc
+                    ├── evaluate.py
+                    ├── loss_functions.py
+                    ├── metrics.py
+                    └── utils.py
 ```text
 ├── data/
 │   ├── raw/                 # Original CSVs (URM.csv, 150_ICM.csv, 500_ICM.csv)
@@ -96,7 +216,7 @@ This repository provides a collection of scripts for:
 │   └── training/                 # Training routines (train_model)
 │
 └── results/                      # Output CSVs of metrics and difference matrices
-```
+````
 
 ---
 
@@ -134,4 +254,3 @@ Adjust parameters and file paths via command-line options or by editing placehol
 
 * For questions on usage or D-Wave connection, reach out to the repository maintainer.
 * Licensed under MIT. Feel free to adapt or extend for your own experiments.
-
