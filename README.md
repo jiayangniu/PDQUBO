@@ -190,39 +190,4 @@ This repository provides a collection of scripts for:
 
 ````
 
----
 
-## Usage Examples
-
-1. **Preprocess & negative sampling**:
-
-   ```bash
-   python scripts/data_negative_sampling.py  --raw-dir data/raw  --out-dir data/processed
-   ```
-
-2. **Run D-Wave Hybrid experiments**:
-
-   ```bash
-   python scripts/run_hybrid_experiment.py  --config configs/hybrid.yaml
-   ```
-
-3. **Train neural recommender**:
-
-   ```bash
-   python scripts/train_recommender.py  --data-dir data/processed  --save-dir saved_models
-   ```
-
-4. **Evaluate feature-masking**:
-
-   ```bash
-   python scripts/deepfm_feature_masking_evaluation.py  --model-dir saved_models
-   ```
-
-Adjust parameters and file paths via command-line options or by editing placeholders.
-
----
-
-## Contact & License
-
-* For questions on usage or D-Wave connection, reach out to the repository maintainer.
-* Licensed under MIT. Feel free to adapt or extend for your own experiments.
