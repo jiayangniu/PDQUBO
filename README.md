@@ -187,35 +187,7 @@ This repository provides a collection of scripts for:
                     ├── loss_functions.py
                     ├── metrics.py
                     └── utils.py
-```text
-├── data/
-│   ├── raw/                 # Original CSVs (URM.csv, 150_ICM.csv, 500_ICM.csv)
-│   └── processed/           # Pickled and preprocessed datasets
-│       ├── dataset_500.pkl
-│       └── dataset_item_feature_500.pkl
-│
-├── scripts/                 # Standalone scripts
-│   ├── data_negative_sampling.py       # Preprocessing & negative sampling
-│   ├── run_hybrid_experiment.py        # D-Wave Hybrid sampling
-│   ├── run_quantum_experiment.py       # QPU sampling via EmbeddingComposite
-│   ├── run_simulated_annealing_experiment.py  # Simulated Annealing
-│   ├── run_sgd_experiment.py           # Custom SGD sampler
-│   ├── run_ts_experiment.py            # Tabu Search sampler
-│   ├── train_recommender.py            # Neural recommender training (BPR)
-│   ├── evaluate_utils.py               # Evaluation helper functions
-│   ├── evaluate_and_aggregate_metrics.py  # Merge sampling results & compute metrics
-│   ├── evaluate_sgd_metrics.py         # Evaluate SGD sampling results
-│   ├── deepfm_feature_masking_evaluation.py  # Pairwise masking on DeepFM
-│   ├── deepfm_individual_masking_evaluation.py  # Individual masking on DeepFM
-│   ├── fibinet_individual_masking_evaluation.py  # Individual masking on FiBiNET
-│   └── fibinet_pairwise_masking_evaluation.py    # Pairwise masking on FiBiNET
-│
-├── src/                          # Core modules
-│   ├── models/                   # Model definitions (RecommenderSystem, etc.)
-│   ├── utils/                    # Utility functions, metrics, loss, evaluation
-│   └── training/                 # Training routines (train_model)
-│
-└── results/                      # Output CSVs of metrics and difference matrices
+
 ````
 
 ---
