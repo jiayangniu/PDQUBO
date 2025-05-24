@@ -46,16 +46,7 @@ This repository provides a collection of scripts for:
    export DWAVE_API_ENDPOINT="https://cloud.dwavesys.com/sapi"
    ```
 
-3. **(Optional) Configure `~/.config/dwave/dwave.conf`**:
-
-   ```ini
-   [defaults]
-   endpoint = https://cloud.dwavesys.com/sapi
-   token    = YOUR_API_TOKEN
-   solver   = advantage_system1
-   ```
-
-4. **Test connectivity** in Python:
+3. **Test connectivity** in Python:
 
    ```python
    from dwave.system import LeapHybridSampler
