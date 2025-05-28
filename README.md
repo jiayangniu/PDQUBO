@@ -9,6 +9,14 @@ This repository provides a collection of scripts for:
 
 ---
 
+The datasets
+
+* **150ICM** and **500ICM**: Benchmark datasets adapted from the QuantumCLEF challenge [https://qclef.dei.unipd.it/].
+* **Avazu**: [Avazu on Kaggle](https://www.kaggle.com/competitions/avazu-ctr-prediction).
+* **Criteo**: [https://huggingface.co/datasets/criteo/CriteoClickLogs].
+
+These datasets are preprocessed for feature selection and recommendation evaluation tasks.
+
 ## Prerequisites
 
 * **Python 3.8+**
