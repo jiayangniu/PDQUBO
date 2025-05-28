@@ -215,7 +215,7 @@ These scripts solve the QUBO problem using D-Wave solvers and identify a relevan
 After feature selection:
 
 - Use `CTR_eval.py` to re-evaluate the model using **only the selected features**.
-- This step computes metrics such as **nDCG**, **Recall@K**, and **Hit@K** to assess performance.
+- This step computes metrics such as **nDCG**, **AUC**, and **Hit@K** to assess performance.
 
 ---
 
