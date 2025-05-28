@@ -61,6 +61,8 @@ These datasets are preprocessed for feature selection and recommendation evaluat
    sampler = LeapHybridSampler()
    print(sampler.solver.id)  # should display your solver name
    ```
+Note: Access to D-Wave quantum annealers requires valid credentials on the [D-Wave Leap platform](https://cloud.dwavesys.com/leap/).  
+You can request usage permissions (including trial access) directly from D-Wave via the Leap portal.
 
 ---
 
