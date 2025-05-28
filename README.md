@@ -189,4 +189,42 @@ These datasets are preprocessed for feature selection and recommendation evaluat
 
 ````
 
+## How to Run PDQUBO (CTR Task Example)
+
+To fully execute the PDQUBO pipeline on a click-through rate (CTR) prediction task, follow these main steps:
+
+### 1. Generate the QUBO Matrix
+
+Begin by training the CTR prediction model (e.g., **DeepFM** or **FiBiNET**) using `CTR.py`.
+
+- During this process, **counterfactual examples** are generated to assess feature influence.
+- A **Q matrix** is then constructed to represent feature importance and interactions in QUBO form.
+- To ensure reliable results, it is important to **tune the model parameters** until training is stable and the counterfactual outputs are consistent.
+
+### 2. Perform Quantum Feature Selection
+
+Once the Q matrix is ready, use one of the following scripts to perform feature selection:
+
+- `QA_sample.py`: for **quantum annealing** only.
+- `hybrid_sample.py`: for **hybrid quantum-classical optimization**.
+
+These scripts solve the QUBO problem using D-Wave solvers and identify a relevant subset of features.
+
+### 3. Evaluate the Model with Selected Features
+
+After feature selection:
+
+- Use `CTR_eval.py` to re-evaluate the model using **only the selected features**.
+- This step computes metrics such as **nDCG**, **Recall@K**, and **Hit@K** to assess performance.
+
+---
+
+This three-stage workflow ensures that:
+
+- Feature selection is **informed by model-aware counterfactual reasoning**.
+- Optimization is performed using **quantum/hybrid solvers**.
+- Evaluation is based on **practical recommender system metrics**.
+
+> While this example focuses on CTR prediction, the same workflow applies to other tasks (e.g., NCF, MLP) within the repository.
+
 
